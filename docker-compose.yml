@@ -1,6 +1,6 @@
 services:
   jekyll:
-    image: ruby:4.0-slim@sha256:d8cb2c0714bdaba0f318af897a01d2dbde3cfa8e62d47e99cea55feb13c0e90d
+    image: ruby:4.0-slim@sha256:ccc3afdcf3fdf474e7faea6b82ee071e5744c1c045bbf126cc9ecd407f8ce0df
     working_dir: /site
     ports:
       - "4000:4000"
